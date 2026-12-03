@@ -190,3 +190,4 @@ scrape_timestamp,andata_tratta,andata_data,andata_compagnia,andata_orario,andata
 2026-11-26T22:42:51.837Z,TRN->CTA,2026-12-20,Wizz Air,19:40->21:35,139,,,,,
 2026-11-27T22:25:58.181Z,TRN->CTA,2026-12-20,Wizz Air,19:40->21:35,141,,,,,
 2026-11-29T21:31:03.316Z,,,,,,CTA->TRN,2027-01-06,Ryanair,06:00->08:00,152
+2026-12-03T20:28:28.494Z,,,,,,CTA->TRN,2027-01-06,ITA,06:00->14:30,170
